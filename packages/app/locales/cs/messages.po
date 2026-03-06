@@ -1,0 +1,164 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2025-01-15 12:00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language: cs\n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: features/home/auth-test-button.tsx:65
+#: features/home/login-test.tsx:152
+#. placeholder {0}: isSigningIn ? 'Signing In...' : 'Sign In'
+#. placeholder {0}: isTesting ? 'Testing...' : user ? 'Test Auth (Authenticated)' : 'Test Auth (Not Authenticated)'
+msgid "{0}"
+msgstr "{0}"
+
+#: features/home/screen.tsx:81
+msgid ""
+"A production-ready monorepo template for building cross-platform "
+"applications with Next.js and React Native (Expo)"
+msgstr ""
+"Šablona monorepa připravená k výrobě pro vývoj multiplatformních aplikací s "
+"Next.js a React Native (Expo)"
+
+#: features/home/screen.tsx:204
+msgid "Check the README.md for setup instructions and documentation"
+msgstr "Zkontrolujte README.md pro pokyny k nastavení a dokumentaci."
+
+#: features/home/auth-test-button.tsx:75
+msgid ""
+"Click to test the protected tRPC procedure. This will work whether you're "
+"authenticated or not, but will show different results."
+msgstr ""
+"Klikněte pro testování chráněné tRPC procedury. To bude fungovat, ať už "
+"jste autentizováni, nebo ne, ale zobrazí různé výsledky."
+
+#: features/home/screen.tsx:69
+msgid "Cross-platform monorepo template"
+msgstr "Šablona monorepa pro více platforem"
+
+#: features/home/locale-demo.tsx:42
+msgid "Current Locale"
+msgstr "Aktuální lokalita"
+
+#: features/home/auth-test-button.tsx:56
+#. placeholder {0}: user ? 'Authenticated' : 'Not Authenticated'
+msgid "Current Status: {0}"
+msgstr "Aktuální stav: {0}"
+
+#: features/home/screen.tsx:154
+msgid "Demo Features"
+msgstr "Demo funkce"
+
+#: features/home/login-test.tsx:107
+msgid "Email"
+msgstr "E-mail"
+
+#: features/home/login-test.tsx:75
+#. placeholder {0}: user.email
+msgid "Email: {0}"
+msgstr "Email: {0}"
+
+#: features/home/locale-demo.tsx:128
+msgid "Example Translated Text"
+msgstr "Příklad přeloženého textu"
+
+#: features/home/screen.tsx:181
+msgid "Internationalization (i18n)"
+msgstr "Mezinárodní lokalizace (i18n)"
+
+#: features/home/locale-demo.tsx:29
+msgid "Internationalization (i18n) Demo"
+msgstr "Demonstrace internacionalizace (i18n)"
+
+#: features/home/locale-demo.tsx:47
+msgid "Language"
+msgstr "Jazyk"
+
+#: features/home/locale-demo.tsx:66
+msgid "Language Code"
+msgstr "Kód jazyka"
+
+#: features/home/locale-demo.tsx:58
+msgid "Language Tag"
+msgstr "Jazyková značka"
+
+#: features/home/login-test.tsx:129
+msgid "Password"
+msgstr "Heslo"
+
+#: features/home/login-test.tsx:85
+msgid "Sign Out"
+msgstr "Odhlásit se"
+
+#: features/home/login-test.tsx:72
+msgid "Signed In"
+msgstr "Přihlášeno"
+
+#: features/home/login-test.tsx:101
+msgid "Supabase Auth Test"
+msgstr "Testování autentizace Supabase"
+
+#: features/home/locale-demo.tsx:87
+msgid "Switch Language"
+msgstr "Změnit jazyk"
+
+#: features/home/auth-test-button.tsx:53
+msgid "Test Protected tRPC Procedure"
+msgstr "Testovaný chráněný tRPC postup"
+
+#: features/home/screen.tsx:184
+msgid ""
+"Test the useLocale hook to switch languages and see how translations work "
+"in real-time"
+msgstr ""
+"Otestujte použití hooku useLocale pro přepínání jazyků a zjistěte, jak "
+"překlady fungují v reálném čase."
+
+#: features/home/locale-demo.tsx:74
+msgid "Text Direction"
+msgstr "Směr textu"
+
+#: features/home/locale-demo.tsx:131
+msgid ""
+"This text changes based on the selected locale. The useLocale hook provides "
+"access to locale information and works seamlessly with Lingui for "
+"translations."
+msgstr ""
+"Tento text se mění podle vybraného jazyka. Hook useLocale poskytuje přístup "
+"k informacím o jazyce a bezproblémově funguje s Lingui pro překlady."
+
+#: features/home/screen.tsx:157
+msgid ""
+"Try out authentication and protected API endpoints to see the template in "
+"action"
+msgstr ""
+"Vyzkoušejte autentizaci a chráněné API koncové body, abyste viděli šablonu "
+"v akci."
+
+#: features/home/locale-demo.tsx:143
+msgid "Usage Example"
+msgstr "Příklad použití"
+
+#: features/home/locale-demo.tsx:32
+msgid ""
+"Use the useLocale hook to access locale information and switch languages "
+"dynamically"
+msgstr ""
+"Použijte hook useLocale k přístupu k informacím o lokalizaci a dynamické "
+"změně jazyků."
+
+#: features/home/login-test.tsx:79
+#. placeholder {0}: user.id.slice(0, 8)
+msgid "User ID: {0}..."
+msgstr "Uživatelské ID: {0}..."
+
+#: features/home/screen.tsx:97
+msgid "What's Included"
+msgstr "Co je zahrnuto"

@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "storybook-native",
+    "slug": "storybook-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "system",
+    "splash": {
+      "image": "./assets/logo.png",
+      "backgroundColor": "#ffffff",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nexpo.storybook"
+    },
+    "android": {
+      "package": "com.nexpo.storybook"
+    }
+  }
+}
