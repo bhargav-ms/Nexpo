@@ -6998,12 +6998,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-dom@npm:19.1.11":
-  version: 19.1.11
-  resolution: "@types/react-dom@npm:19.1.11"
+"@types/react-dom@npm:19.2.3":
+  version: 19.2.3
+  resolution: "@types/react-dom@npm:19.2.3"
   peerDependencies:
-    "@types/react": ^19.0.0
-  checksum: 10/2fba541180fd341ffa81c867822470fb287e6b738a7b79b65532d7cf25339f820140a75015bd98f456518289963518cdc2e63cf31e35d5ae31b11aaf6ef99b46
+    "@types/react": ^19.2.0
+  checksum: 10/616c4a8aee250ea05fb1e7b98e7e00475dd3a6c1c30d7be18b4b93caba832f4203106b3a496a6b147e5acc2da14575eca47bce234c633bca1f8430ef8ffb234a
   languageName: node
   linkType: hard
 
@@ -7536,7 +7536,7 @@ __metadata:
     jsdom: "npm:^25.0.1"
     moti: "npm:^0.30.0"
     react: "npm:19.1.0"
-    react-dom: "npm:19.1.0"
+    react-dom: "npm:19.2.4"
     react-native: "npm:0.81.5"
     react-native-reanimated: "npm:4.1.6"
     react-native-safe-area-context: "npm:~5.6.0"
@@ -9590,7 +9590,7 @@ __metadata:
     moti: "npm:^0.30.0"
     react: "npm:19.1.0"
     react-compiler-runtime: "npm:1.0.0"
-    react-dom: "npm:19.1.0"
+    react-dom: "npm:19.2.4"
     react-native: "npm:0.81.5"
     react-native-gesture-handler: "npm:~2.28.0"
     react-native-reanimated: "npm:4.1.6"
@@ -10644,7 +10644,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"husky@npm:^9.1.7":
+"husky@npm:9.1.7":
   version: 9.1.7
   resolution: "husky@npm:9.1.7"
   bin:
@@ -12471,7 +12471,7 @@ __metadata:
     "@types/negotiator": "npm:^0.6.4"
     "@types/react": "npm:19.1.10"
     check-dependency-version-consistency: "npm:6.0.0"
-    husky: "npm:^9.1.7"
+    husky: "npm:9.1.7"
     lingui-ai-translate: "npm:0.1.4"
     lint-staged: "npm:16.3.1"
     supabase: "npm:2.76.15"
@@ -12505,7 +12505,7 @@ __metadata:
     playwright: "npm:1.58.2"
     raf: "npm:^3.4.1"
     react: "npm:19.1.0"
-    react-dom: "npm:19.1.0"
+    react-dom: "npm:19.2.4"
     react-native: "npm:0.81.5"
     react-native-reanimated: "npm:4.1.6"
     react-native-web: "npm:0.21.2"
@@ -13594,14 +13594,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:19.1.0":
-  version: 19.1.0
-  resolution: "react-dom@npm:19.1.0"
+"react-dom@npm:19.2.4":
+  version: 19.2.4
+  resolution: "react-dom@npm:19.2.4"
   dependencies:
-    scheduler: "npm:^0.26.0"
+    scheduler: "npm:^0.27.0"
   peerDependencies:
-    react: ^19.1.0
-  checksum: 10/c5b58605862c7b0bb044416b01c73647bb8e89717fb5d7a2c279b11815fb7b49b619fe685c404e59f55eb52c66831236cc565c25ee1c2d042739f4a2cc538aa2
+    react: ^19.2.4
+  checksum: 10/ec17721a8cb131bc33480a9f738bc5bbfe4bd11b11cf69f3f473605346578a329ad26ceef6ef0761ea67a4b455803407dd7ed4ba3d8a5abd2cee8c32d221e498
   languageName: node
   linkType: hard
 
@@ -14881,14 +14881,14 @@ __metadata:
     "@tamagui/config": "npm:1.144.4"
     "@types/node": "npm:20.19.35"
     "@types/react": "npm:19.1.10"
-    "@types/react-dom": "npm:19.1.11"
+    "@types/react-dom": "npm:19.2.3"
     "@vitejs/plugin-react": "npm:5.1.4"
     "@vitest/browser-playwright": "npm:4.0.18"
     "@vitest/coverage-v8": "npm:4.0.18"
     globals: "npm:^16.4.0"
     playwright: "npm:1.58.2"
     react: "npm:19.1.0"
-    react-dom: "npm:19.1.0"
+    react-dom: "npm:19.2.4"
     react-native: "npm:0.81.5"
     storybook: "npm:10.2.13"
     tamagui: "npm:1.144.4"
@@ -15694,7 +15694,7 @@ __metadata:
     "@vitest/coverage-v8": "npm:4.0.18"
     jsdom: "npm:^25.0.1"
     react: "npm:19.1.0"
-    react-dom: "npm:19.1.0"
+    react-dom: "npm:19.2.4"
     react-native: "npm:0.81.5"
     tamagui: "npm:1.144.4"
     typescript: "npm:~5.9.2"
