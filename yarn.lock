@@ -9582,7 +9582,7 @@ __metadata:
     dotenv-cli: "npm:^7.4.2"
     expo: "npm:54.0.33"
     expo-image: "npm:3.0.11"
-    expo-linear-gradient: "npm:15.0.8"
+    expo-linear-gradient: "npm:55.0.8"
     expo-linking: "npm:8.0.11"
     expo-localization: "npm:17.0.8"
     expo-splash-screen: "npm:31.0.13"
@@ -9691,14 +9691,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"expo-linear-gradient@npm:15.0.8":
-  version: 15.0.8
-  resolution: "expo-linear-gradient@npm:15.0.8"
+"expo-linear-gradient@npm:55.0.8":
+  version: 55.0.8
+  resolution: "expo-linear-gradient@npm:55.0.8"
   peerDependencies:
     expo: "*"
     react: "*"
     react-native: "*"
-  checksum: 10/41f2357309bb02720c70c1525a97c325273e0622c91deee15163bb71c45b8d853429f230df5f200d7234ebb76a8a648c3c75db3011de4698573c00fe3e3b6950
+  checksum: 10/447f9f5c2c079444f9ef48f62ddc0012505c913c9bc28d9c7b351916aef0d9f3fc6f6084f172b30061e7d7052c111a6c12879704ed6deacb4eb11d3fdccaa5ae
   languageName: node
   linkType: hard
 
@@ -10644,7 +10644,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"husky@npm:^9.1.7":
+"husky@npm:9.1.7":
   version: 9.1.7
   resolution: "husky@npm:9.1.7"
   bin:
@@ -12471,7 +12471,7 @@ __metadata:
     "@types/negotiator": "npm:^0.6.4"
     "@types/react": "npm:19.1.10"
     check-dependency-version-consistency: "npm:6.0.0"
-    husky: "npm:^9.1.7"
+    husky: "npm:9.1.7"
     lingui-ai-translate: "npm:0.1.4"
     lint-staged: "npm:16.3.1"
     supabase: "npm:2.76.15"
